@@ -8558,7 +8558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FBR_Footprints:TE_776262-1"
+		(property "Footprint" "FBR_Footprints:TE_776267-1"
 			(at 259.08 43.18 0)
 			(effects
 				(font
