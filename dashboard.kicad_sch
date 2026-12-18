@@ -6067,16 +6067,6 @@
 		)
 		(uuid "641a84ba-ed41-4b37-8bdc-d9b647ab3e3a")
 	)
-	(label "Starter_12V"
-		(at 129.54 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65f09e9d-b416-4c48-b2ed-10c528c054e2")
-	)
 	(label "Shutdown2"
 		(at 247.65 116.84 180)
 		(effects
@@ -9072,7 +9062,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SS34")
-		(at 30.48 44.45 0)
+		(at 30.48 44.45 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9287,6 +9277,72 @@
 			(project "dashboard"
 				(path "/e03820ab-31df-4dd3-bbbf-004e9f7c6b92"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 129.54 128.27 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae9e668f-fd1b-460f-be2c-22e99058504e")
+		(property "Reference" "#PWR012"
+			(at 125.73 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 133.35 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 129.54 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f6c1c68-6442-430a-97ef-b607a544d7a5")
+		)
+		(instances
+			(project "dashboard"
+				(path "/e03820ab-31df-4dd3-bbbf-004e9f7c6b92"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
